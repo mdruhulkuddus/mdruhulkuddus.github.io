@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Md. Ruhul Kuddus – CV</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 10mm 12mm;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html, body {
+      font-family: "Helvetica Neue", Helvetica, Arial, "Segoe UI", sans-serif;
+      color: #1a1a1a;
+      font-size: 9.6pt;
+      line-height: 1.4;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    a { color: #16a34a; text-decoration: none; }
+
+    /* === Header === */
+    .header {
+      border-bottom: 2px solid #16a34a;
+      padding-bottom: 8px;
+      margin-bottom: 11px;
+    }
+    .header .name {
+      font-size: 22pt;
+      font-weight: 700;
+      letter-spacing: -0.5pt;
+      color: #0f1f12;
+      line-height: 1.05;
+    }
+    .header .title {
+      font-size: 11pt;
+      color: #16a34a;
+      font-weight: 600;
+      margin-top: 2px;
+      letter-spacing: 0.2pt;
+    }
+    .header .contact {
+      margin-top: 7px;
+      font-size: 9pt;
+      color: #444;
+    }
+    .header .contact .sep { color: #bbb; margin: 0 5px; }
+
+    /* === Section === */
+    .section { margin-bottom: 8px; }
+    .section:last-child { margin-bottom: 0; }
+    .section h2 {
+      font-size: 10.5pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1pt;
+      color: #0f1f12;
+      border-bottom: 1px solid #d6e9da;
+      padding-bottom: 2px;
+      margin-bottom: 6px;
+    }
+    .section h2 .accent { color: #16a34a; }
+
+    /* === Summary === */
+    .summary { font-size: 9.8pt; line-height: 1.5; color: #2a2a2a; }
+
+    /* === Skills (table-based for ATS) === */
+    table.skills {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 9.5pt;
+    }
+    table.skills td {
+      padding: 2px 0;
+      vertical-align: top;
+    }
+    table.skills td.label {
+      width: 110px;
+      font-weight: 700;
+      color: #0f1f12;
+      padding-right: 12px;
+    }
+    table.skills td.value { color: #2a2a2a; }
+
+    /* === Experience (single-column, no flex) === */
+    .role { margin-bottom: 8px; }
+    .role:last-child { margin-bottom: 0; }
+    .role .title-line {
+      font-size: 10pt;
+      font-weight: 700;
+      color: #0f1f12;
+    }
+    .role .meta-line {
+      font-size: 9pt;
+      color: #16a34a;
+      font-weight: 600;
+      margin-top: 1px;
+    }
+    .role .meta-line .date {
+      color: #555;
+      font-weight: 500;
+      margin-left: 4px;
+    }
+    .role .meta-line .sep { color: #bbb; margin: 0 5px; }
+    .role ul {
+      list-style: disc outside;
+      padding-left: 15px;
+      margin-top: 3px;
+    }
+    .role ul li {
+      font-size: 9.5pt;
+      line-height: 1.45;
+      color: #2a2a2a;
+      margin-bottom: 2px;
+    }
+    .role ul li::marker { color: #16a34a; font-size: 10pt; }
+    .role .tech {
+      font-size: 8.8pt;
+      color: #555;
+      margin-top: 3px;
+      padding-left: 15px;
+    }
+    .role .tech b { color: #0f1f12; font-weight: 600; }
+
+    /* === Projects === */
+    .project { margin-bottom: 5px; }
+    .project:last-child { margin-bottom: 0; }
+    .project .title-line {
+      font-size: 9.7pt;
+      font-weight: 700;
+      color: #0f1f12;
+    }
+    .project .stack-line {
+      font-size: 8.6pt;
+      color: #555;
+      margin-top: 0;
+    }
+    .project .one-line {
+      font-size: 9.2pt;
+      color: #2a2a2a;
+      line-height: 1.4;
+      margin-top: 2px;
+    }
+    .project ul {
+      list-style: disc outside;
+      padding-left: 14px;
+      margin-top: 2px;
+    }
+    .project ul li {
+      font-size: 9.1pt;
+      line-height: 1.35;
+      color: #2a2a2a;
+      margin-bottom: 0;
+    }
+    .project ul li::marker { color: #16a34a; }
+    .project ul li b { color: #0f1f12; font-weight: 700; }
+
+    /* === Education === */
+    .edu { margin-bottom: 5px; font-size: 9.6pt; line-height: 1.45; }
+    .edu:last-child { margin-bottom: 0; }
+    .edu .degree { font-weight: 700; color: #0f1f12; }
+    .edu .school { color: #16a34a; font-weight: 600; }
+    .edu .meta { color: #555; }
+    .edu .sep { color: #bbb; margin: 0 5px; }
+    .edu .date { color: #555; font-weight: 500; }
+
+    /* === Two-column block (cert + achievements) === */
+    table.two-col {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 0;
+    }
+    table.two-col > tbody > tr > td {
+      vertical-align: top;
+      padding: 0;
+      width: 50%;
+    }
+    table.two-col > tbody > tr > td.gap { width: 14px; }
+
+    /* === Compact list (cert / achievements) === */
+    ul.compact {
+      list-style: disc outside;
+      padding-left: 14px;
+      margin-top: 0;
+    }
+    ul.compact li {
+      font-size: 9.3pt;
+      line-height: 1.42;
+      color: #2a2a2a;
+      margin-bottom: 2px;
+    }
+    ul.compact li::marker { color: #16a34a; }
+    ul.compact li b { color: #0f1f12; font-weight: 700; }
+    ul.compact li .meta { color: #666; }
+
+    /* Page break helper */
+    .page-break { page-break-before: always; }
+  </style>
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header">
+    <div class="name">Md. Ruhul Kuddus</div>
+    <div class="title">Full-Stack Software Engineer</div>
+    <div class="contact">
+      ruhulkuddus.cse@gmail.com<span class="sep">|</span>+880 1845-709663<span class="sep">|</span>Mohakhali, Dhaka <span class="sep">|</span>github.com/mdruhulkuddus<span class="sep">|</span>linkedin.com/in/mdruhulkuddus
+    </div>
+  </header>
+
+  <!-- ============ SUMMARY ============ -->
+  <section class="section">
+    <h2>Professional <span class="accent">Summary</span></h2>
+    <p class="summary">
+      Full-Stack Software Engineer with 2.5+ years of professional experience at DSi (DS Innovators), specializing in the Laravel stack and increasingly Java Spring Boot with React (TypeScript). Designed and shipped two internal production products &ndash; Qwiz (multi-role question bank) and Event Attendance (real-time attendance) &ndash; and currently contributing to DMS (DSHE), a national-scale education monitoring platform for the Government of Bangladesh with UNICEF support. ICPC participant with 500+ competitive programming problems solved across major online judges.
+    </p>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section class="section">
+    <h2>Technical <span class="accent">Skills</span></h2>
+    <table class="skills">
+      <tr><td class="label">Languages</td><td class="value">PHP, JavaScript, Java, TypeScript, SQL, C++, Python, HTML, CSS</td></tr>
+      <tr><td class="label">Backend</td><td class="value">Laravel, Java Spring Boot, REST APIs, OAuth 2.0, Eloquent ORM, JPA / Hibernate</td></tr>
+      <tr><td class="label">Frontend</td><td class="value">React, Inertia.js, TailwindCSS, Bootstrap 5, jQuery, Ajax</td></tr>
+      <tr><td class="label">Databases</td><td class="value">PostgreSQL, MySQL &ndash; schema design, complex queries, advanced reporting</td></tr>
+      <tr><td class="label">Tools</td><td class="value">Git, GitHub, Docker, Postman, JetBrains IDEs, Linux, WordPress</td></tr>
+      <tr><td class="label">Concepts</td><td class="value">OOP, SOLID, Design Patterns, Data Structures &amp; Algorithms, Clean Code, Software Testing, R&amp;D</td></tr>
+    </table>
+  </section>
+
+  <!-- ============ EXPERIENCE ============ -->
+  <section class="section">
+    <h2>Professional <span class="accent">Experience</span></h2>
+
+    <div class="role">
+      <div class="title-line">Junior Software Engineer &ndash; Support &amp; Development</div>
+      <div class="meta-line">DSi (DS Innovators), Dhaka<span class="sep">&middot;</span><span class="date">Nov 2023 &ndash; Present</span></div>
+      <ul>
+        <li>Designed and delivered <b>Qwiz</b>, a multi-role question-bank platform with a three-reviewer blind consensus workflow, OAuth-based role management (Contributor / Reviewer / Setter / Admin), and an audit-trail-aware PostgreSQL schema.</li>
+        <li>Designed and delivered <b>Event Attendance</b>, DSi's internal real-time attendance system replacing manual tracking &ndash; virtual / physical check-in, duplicate-prevention logic, Excel export, role-based access, and a mobile-first UI.</li>
+        <li>Contributing to <b>DMS (DSHE)</b>, a national-scale education monitoring system &ndash; feature development, bug triage on live production, R&amp;D for new modules, and direct database-level issue resolution.</li>
+        <li>Produced advanced database-driven reports (yearly / quarterly / half-yearly; indicator-, subject- and title-wise) for client-specific requirements beyond the system's built-in scope.</li>
+        <li>Acting as support engineer across <b>ODMS</b>, <b>Banbeis</b> and <b>DMS</b> &ndash; user issue resolution, software testing, bug fixing, advanced reporting, and end-user training.</li>
+      </ul>
+      <div class="tech"><b>Stack:</b> Laravel 11, PHP, Java Spring Boot, React, TypeScript, Inertia.js, PostgreSQL, MySQL, TailwindCSS, Bootstrap, Docker, WordPress.</div>
+    </div>
+
+    <div class="role">
+      <div class="title-line">Intern &ndash; Web Development</div>
+      <div class="meta-line">BASIS Institute of Technology &amp; Management (BITM)<span class="sep">&middot;</span><span class="date">Aug 2022 &ndash; Oct 2022</span></div>
+      <ul>
+        <li>Built production web applications with the PHP / Laravel stack through real-life industry projects under mentorship.</li>
+        <li>Worked through end-to-end project lifecycles &ndash; requirements, schema design, implementation, and testing.</li>
+      </ul>
+      <div class="tech"><b>Stack:</b> PHP, Laravel, MySQL, Bootstrap.</div>
+    </div>
+
+    <div class="role">
+      <div class="title-line">Industrial Trainee &ndash; Web Design &amp; Development</div>
+      <div class="meta-line">LEADS Training &amp; Consulting Ltd.<span class="sep">&middot;</span><span class="date">Jun 2018 &ndash; Aug 2018</span></div>
+      <ul>
+        <li>First professional exposure to web development &ndash; HTML, CSS, PHP and Laravel.</li>
+        <li>Built small-scale projects to consolidate fundamentals of frontend layout and server-side scripting.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ PAGE BREAK ============ -->
+  <div class="page-break"></div>
+
+  <!-- ============ SELECTED PROJECTS ============ -->
+  <section class="section">
+    <h2>Selected <span class="accent">Projects</span></h2>
+
+    <div class="project">
+      <div class="title-line">Qwiz &ndash; Question Bank Management Platform</div>
+      <div class="stack-line"><b style="color:#0f1f12; font-weight:700;">Tech:</b> Laravel 11, Inertia.js, React 18, PostgreSQL, Google OAuth, TailwindCSS</div>
+      <ul>
+        <li>Designed role-based authentication and user-profile system using Laravel and Google OAuth (Contributor, Reviewer, Question Setter, Admin).</li>
+        <li>Built the question submission module &ndash; text and image input, single-choice / multi-choice / paragraph types, with accept-reject feedback visibility.</li>
+        <li>Implemented a three-reviewer blind consensus workflow &ndash; each submission requires evaluation by 3 independent reviewers before acceptance or rejection.</li>
+        <li>Integrated an admin panel for role management, user oversight, question administration, and ghost-reviewer detection; added automated email notifications for assignments, new submissions, and anomalies.</li>
+        <li>Designed and managed the PostgreSQL schema covering users, questions, reviews, tags, categories, and audit trails.</li>
+      </ul>
+    </div>
+
+    <div class="project">
+      <div class="title-line">Event Attendance &ndash; Internal Attendance System</div>
+      <div class="stack-line"><b style="color:#0f1f12; font-weight:700;">Tech:</b> Laravel 11, MySQL, Bootstrap 5, Google OAuth (Socialite)</div>
+      <ul>
+        <li>Designed the complete event lifecycle &ndash; creation, scheduling, real-time status tracking (Ongoing / Upcoming / Finished), and attendee management.</li>
+        <li>Implemented Google OAuth 2.0 via Laravel Socialite, restricting access to DSi organisation accounts with automatic user record creation on first login.</li>
+        <li>Built real-time virtual / physical attendance marking with duplicate-prevention logic.</li>
+        <li>Developed role-based access control (Admin / General User) governing event visibility, user management, and export permissions; built admin user-management panel with modal role promotion / demotion.</li>
+        <li>Implemented formatted Excel export of attendee lists, plus a personal Attendance History module with paginated card view.</li>
+      </ul>
+    </div>
+
+    <div class="project">
+      <div class="title-line">DMS (DSHE) &ndash; Digital Monitoring System</div>
+      <div class="stack-line"><b style="color:#0f1f12; font-weight:700;">Tech:</b> Java Spring Boot, React (TypeScript), PostgreSQL</div>
+      <ul>
+        <li>Handled user issue resolution, bug tracking, and fixing across the live production system serving education officers and institution heads nationwide.</li>
+        <li>Produced combined periodic reports (yearly / quarterly / half-yearly) and analytical breakdowns &ndash; indicator-, subject- and title-wise &ndash; over classroom and general monitoring data.</li>
+        <li>Generated advanced database-driven reports for client-specific requirements beyond the existing system scope, including complex queries and formatted outputs.</li>
+        <li>Performed direct database-level resolution on the live database for data inconsistencies and critical user-reported problems.</li>
+        <li>Led R&amp;D activities &ndash; analysing documentation, proposals, and architecture &ndash; for issue resolution and upcoming feature extensions; conducted software testing and QA across development cycles.</li>
+      </ul>
+    </div>
+
+    <div class="project">
+      <div class="title-line">EbookShare &ndash; Final Year Project (B.Sc, Daffodil Int'l University)</div>
+      <div class="stack-line"><b style="color:#0f1f12; font-weight:700;">Tech:</b> Laravel, PHP, JavaScript, Bootstrap, MySQL</div>
+      <p class="one-line">Laravel-based platform for users to sell, buy, review and share ebooks; designed the MySQL schema and implemented role-based access for buyers and sellers.</p>
+    </div>
+  </section>
+
+  <!-- ============ EDUCATION ============ -->
+  <section class="section">
+    <h2><span class="accent">Education</span></h2>
+
+    <div class="edu">
+      <span class="degree">M.Sc in Computer Science &amp; Engineering (CSE)</span><span class="sep">&middot;</span><span class="school">Jahangirnagar University</span><span class="sep">&middot;</span><span class="meta">CGPA: 3.36 / 4.00</span><span class="sep">&middot;</span><span class="date">Jun 2024 &ndash; Jan 2026</span>
+    </div>
+
+    <div class="edu">
+      <span class="degree">B.Sc in CSE</span><span class="sep">&middot;</span><span class="school">Daffodil International University</span><span class="sep">&middot;</span><span class="meta">CGPA: 3.84 / 4.00</span><span class="sep">&middot;</span><span class="date">Jan 2020 &ndash; Jun 2023</span>
+    </div>
+
+    <div class="edu">
+      <span class="degree">SSC / Dakhil</span><span class="sep">&middot;</span><span class="school">Syedpur S.N.M.S Dakhil Madrasah</span><span class="sep">&middot;</span><span class="meta">GPA: 4.94 / 5.00</span><span class="sep">&middot;</span><span class="date">Apr 2012 &ndash; Jan 2014</span>
+    </div>
+  </section>
+
+  <!-- ============ TWO COLUMN: CERT + ACHIEVEMENTS ============ -->
+  <table class="two-col">
+    <tr>
+      <td>
+        <section class="section">
+          <h2>Certifications &amp; <span class="accent">Training</span></h2>
+          <ul class="compact">
+            <li><b>JAVA with Spring &amp; Spring Boot</b> &ndash; Pondit <span class="meta">(Feb 2024 &ndash; Present)</span></li>
+            <li><b>Web Development with PHP &amp; Laravel</b> &ndash; Ostad <span class="meta">(Feb 2023 &ndash; Jul 2023)</span></li>
+            <li><b>Competitive Programming</b> &ndash; DevSkill <span class="meta">(May 2021 &ndash; Sep 2021)</span></li>
+          </ul>
+        </section>
+      </td>
+      <td class="gap"></td>
+      <td>
+        <section class="section">
+          <h2>Achievements &amp; <span class="accent">Awards</span></h2>
+          <ul class="compact">
+            <li>Delivered <b>2 successful products</b> under tight deadlines, ensuring code quality and user satisfaction.</li>
+            <li>Solved <b>500+</b> competitive programming problems across Codeforces, CodeChef, HackerRank.</li>
+            <li>Participated in <b>ICPC contests 2021 &amp; 2022</b>.</li>
+            <li>CodeChef max rating <b>1047</b>; Codeforces max rating <b>780</b>.</li>
+            <li>Participated in <b>Google Kickstart Online Contest 2022</b>.</li>
+          </ul>
+        </section>
+      </td>
+    </tr>
+  </table>
+
+</body>
+</html>

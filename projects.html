@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects – Md. Ruhul Kuddus</title>
+  <meta name="description" content="Projects shipped at DSi and built personally – Laravel, Spring Boot, React." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230a0a0a'/%3E%3Ctext x='50' y='68' font-family='monospace' font-size='52' font-weight='700' text-anchor='middle' fill='%234ade80'%3ERK%3C/text%3E%3C/svg%3E" />
+  <script>try{var t=localStorage.getItem("rk-portfolio-theme");if(t==="light")document.documentElement.setAttribute("data-theme","light");}catch(e){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <nav id="navbar" class="navbar"></nav>
+  <div class="layout">
+    <aside id="sidebar" class="sidebar"></aside>
+
+    <main class="main">
+      <div class="page-header reveal">
+        <div class="page-tag">// 04 – Projects</div>
+        <h1 class="page-title">Things I've <span class="accent">built</span>.</h1>
+        <p class="page-subtitle">Production systems at DSi plus personal projects on GitHub. Numbered, tagged, linked where I can share them.</p>
+      </div>
+
+      <div class="section-divider reveal">
+        <span class="label">Work / Production</span>
+        <span class="line"></span>
+      </div>
+
+      <section class="projects-grid">
+        <article class="project-card featured reveal">
+          <div class="project-num">01</div>
+          <div class="project-body">
+            <div class="head">
+              <h3>Qwiz – Question Bank Platform</h3>
+              <span class="badge private">Internal</span>
+            </div>
+            <p class="desc">Structured question-bank platform with a three-reviewer blind consensus workflow. Submitters contribute, three independent reviewers evaluate each item, approved questions become a searchable bank.</p>
+            <ul>
+              <li>Role-based auth (Contributor / Reviewer / Question Setter / Admin) via Laravel + Google OAuth.</li>
+              <li>Submission module: text + image input, single-choice / multi-choice / paragraph types, accept-reject feedback to submitters.</li>
+              <li>Three-reviewer consensus engine – each question needs evaluation by 3 independent reviewers before acceptance.</li>
+              <li>Admin panel for role management, user oversight, question administration, ghost-reviewer detection.</li>
+              <li>Automated email notifications for assignments, submissions and anomalies.</li>
+              <li>PostgreSQL schema covering users, questions, reviews, tags, categories, audit trails.</li>
+            </ul>
+            <div class="tag-row">
+              <span class="tag accent">Laravel 11</span>
+              <span class="tag accent">Inertia.js</span>
+              <span class="tag accent">React 18</span>
+              <span class="tag accent">PostgreSQL</span>
+              <span class="tag">Google OAuth</span>
+              <span class="tag">TailwindCSS</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card featured reveal">
+          <div class="project-num">02</div>
+          <div class="project-body">
+            <div class="head">
+              <h3>Event Attendance – Internal Attendance System</h3>
+              <span class="badge live">Live</span>
+            </div>
+            <p class="desc">DSi's internal event &amp; attendance management platform – digitises the previously manual attendance flow for knowledge-sharing sessions, workshops and meetings.</p>
+            <ul>
+              <li>End-to-end event lifecycle – creation, scheduling, real-time status (Ongoing / Upcoming / Finished), attendee management.</li>
+              <li>Google OAuth 2.0 via Laravel Socialite, restricted to DSi organisation accounts with auto user-creation on first login.</li>
+              <li>Real-time attendance marking (virtual or physical) with duplicate-prevention logic.</li>
+              <li>Role-based access control (Admin / General User) controlling event visibility, user management and export permissions.</li>
+              <li>Admin user-management panel with modal-based role promotion / demotion and instant role application.</li>
+              <li>Excel export – formatted .xlsx with event metadata and full attendance records.</li>
+              <li>Personal attendance-history module with paginated reverse-chronological card view.</li>
+              <li>Responsive UI – fixed sidebar on desktop, bottom nav on mobile (Bootstrap 5).</li>
+            </ul>
+            <div class="tag-row">
+              <span class="tag accent">Laravel 11</span>
+              <span class="tag accent">MySQL</span>
+              <span class="tag accent">Bootstrap 5</span>
+              <span class="tag">Google OAuth</span>
+              <span class="tag">Socialite</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card featured reveal">
+          <div class="project-num">03</div>
+          <div class="project-body">
+            <div class="head">
+              <h3>DMS (DSHE) – Digital Monitoring System</h3>
+              <span class="badge live">Live · National-scale</span>
+            </div>
+            <p class="desc">National-scale web &amp; mobile education monitoring platform developed by DSi for DSHE, Bangladesh, with UNICEF support – digitises field-level school inspections across secondary &amp; higher-secondary institutions.</p>
+            <ul>
+              <li>User issue resolution and bug fixing across the live production system serving education officers and institution heads nationwide.</li>
+              <li>Combined periodic reports (yearly / quarterly / half-yearly) and analytical breakdowns – indicator-, subject- and title-wise – over classroom and general monitoring data.</li>
+              <li>Advanced database-driven reports for client-specific requirements beyond the existing system scope – complex queries, formatted outputs.</li>
+              <li>Direct database-level resolution on the live database for data inconsistencies and critical user-reported issues.</li>
+              <li>Led R&amp;D – documentation, proposals, architecture analysis – for both issue resolution and upcoming feature extensions.</li>
+              <li>QA / software testing for existing features and new development cycles; documented system issues with analysis &amp; proposed solutions.</li>
+            </ul>
+            <div class="tag-row">
+              <span class="tag accent">Java Spring Boot</span>
+              <span class="tag accent">React TypeScript</span>
+              <span class="tag accent">PostgreSQL</span>
+              <span class="tag">Support &amp; QA</span>
+              <span class="tag">R&amp;D</span>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <div class="section-divider reveal">
+        <span class="label">Personal / Open Source</span>
+        <span class="line"></span>
+      </div>
+
+      <section class="projects-grid">
+        <article class="project-card reveal">
+          <div class="project-num">04</div>
+          <div class="project-body">
+            <div class="head">
+              <h3>EbookShare – Final Year Project</h3>
+              <span class="badge completed">Completed</span>
+            </div>
+            <p class="desc">Online platform to sell, buy, review and share ebooks – final-year project for the BSc in CSE.</p>
+            <div class="tag-row">
+              <span class="tag accent">Laravel</span>
+              <span class="tag">PHP</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">Bootstrap</span>
+              <span class="tag">MySQL</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/mdruhulkuddus" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.66 5.58.66 11.86c0 5.02 3.25 9.27 7.76 10.77.57.1.78-.25.78-.55v-1.94c-3.16.69-3.82-1.36-3.82-1.36-.51-1.31-1.26-1.66-1.26-1.66-1.03-.71.08-.7.08-.7 1.14.08 1.74 1.17 1.74 1.17 1.01 1.74 2.66 1.24 3.31.95.1-.74.4-1.24.72-1.53-2.52-.29-5.17-1.26-5.17-5.61 0-1.24.44-2.25 1.17-3.04-.12-.29-.51-1.44.11-3.01 0 0 .96-.31 3.13 1.16a10.8 10.8 0 0 1 5.7 0c2.17-1.47 3.13-1.16 3.13-1.16.62 1.57.23 2.72.11 3.01.73.79 1.17 1.8 1.17 3.04 0 4.36-2.65 5.31-5.18 5.6.41.35.78 1.04.78 2.1v3.11c0 .3.21.66.79.55 4.5-1.5 7.75-5.75 7.75-10.77C23.34 5.58 18.27.5 12 .5Z"/></svg>
+                Code
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-num">05</div>
+          <div class="project-body">
+            <div class="head">
+              <h3>Inventory Management System (POS)</h3>
+              <span class="badge completed">Completed</span>
+            </div>
+            <p class="desc">Full-feature point-of-sale and inventory system for a small shop – products, stock, sales, reports.</p>
+            <div class="tag-row">
+              <span class="tag accent">Laravel</span>
+              <span class="tag">PHP</span>
+              <span class="tag">Axios</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">Bootstrap</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/mdruhulkuddus" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.66 5.58.66 11.86c0 5.02 3.25 9.27 7.76 10.77.57.1.78-.25.78-.55v-1.94c-3.16.69-3.82-1.36-3.82-1.36-.51-1.31-1.26-1.66-1.26-1.66-1.03-.71.08-.7.08-.7 1.14.08 1.74 1.17 1.74 1.17 1.01 1.74 2.66 1.24 3.31.95.1-.74.4-1.24.72-1.53-2.52-.29-5.17-1.26-5.17-5.61 0-1.24.44-2.25 1.17-3.04-.12-.29-.51-1.44.11-3.01 0 0 .96-.31 3.13 1.16a10.8 10.8 0 0 1 5.7 0c2.17-1.47 3.13-1.16 3.13-1.16.62 1.57.23 2.72.11 3.01.73.79 1.17 1.8 1.17 3.04 0 4.36-2.65 5.31-5.18 5.6.41.35.78 1.04.78 2.1v3.11c0 .3.21.66.79.55 4.5-1.5 7.75-5.75 7.75-10.77C23.34 5.58 18.27.5 12 .5Z"/></svg>
+                Code
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-num">06</div>
+          <div class="project-body">
+            <div class="head">
+              <h3>React Bangla Tutorial</h3>
+              <span class="badge live">Live</span>
+            </div>
+            <p class="desc">Bangla-language React documentation and learning site – comprehensive resources for new Bangla-speaking developers.</p>
+            <div class="tag-row">
+              <span class="tag accent">React</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">Bootstrap</span>
+              <span class="tag">CSS</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/mdruhulkuddus/react-bangla-tutorial" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.66 5.58.66 11.86c0 5.02 3.25 9.27 7.76 10.77.57.1.78-.25.78-.55v-1.94c-3.16.69-3.82-1.36-3.82-1.36-.51-1.31-1.26-1.66-1.26-1.66-1.03-.71.08-.7.08-.7 1.14.08 1.74 1.17 1.74 1.17 1.01 1.74 2.66 1.24 3.31.95.1-.74.4-1.24.72-1.53-2.52-.29-5.17-1.26-5.17-5.61 0-1.24.44-2.25 1.17-3.04-.12-.29-.51-1.44.11-3.01 0 0 .96-.31 3.13 1.16a10.8 10.8 0 0 1 5.7 0c2.17-1.47 3.13-1.16 3.13-1.16.62 1.57.23 2.72.11 3.01.73.79 1.17 1.8 1.17 3.04 0 4.36-2.65 5.31-5.18 5.6.41.35.78 1.04.78 2.1v3.11c0 .3.21.66.79.55 4.5-1.5 7.75-5.75 7.75-10.77C23.34 5.58 18.27.5 12 .5Z"/></svg>
+                Code
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-num">07</div>
+          <div class="project-body">
+            <div class="head">
+              <h3>Code-Library</h3>
+              <span class="badge live">500+ problems</span>
+            </div>
+            <p class="desc">Curated solutions to 500+ problems from various online judges and competitive-programming contests – algorithms, data structures, problem patterns.</p>
+            <div class="tag-row">
+              <span class="tag accent">C++</span>
+              <span class="tag">DSA</span>
+              <span class="tag">Algorithms</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/mdruhulkuddus/Code-Library" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.66 5.58.66 11.86c0 5.02 3.25 9.27 7.76 10.77.57.1.78-.25.78-.55v-1.94c-3.16.69-3.82-1.36-3.82-1.36-.51-1.31-1.26-1.66-1.26-1.66-1.03-.71.08-.7.08-.7 1.14.08 1.74 1.17 1.74 1.17 1.01 1.74 2.66 1.24 3.31.95.1-.74.4-1.24.72-1.53-2.52-.29-5.17-1.26-5.17-5.61 0-1.24.44-2.25 1.17-3.04-.12-.29-.51-1.44.11-3.01 0 0 .96-.31 3.13 1.16a10.8 10.8 0 0 1 5.7 0c2.17-1.47 3.13-1.16 3.13-1.16.62 1.57.23 2.72.11 3.01.73.79 1.17 1.8 1.17 3.04 0 4.36-2.65 5.31-5.18 5.6.41.35.78 1.04.78 2.1v3.11c0 .3.21.66.79.55 4.5-1.5 7.75-5.75 7.75-10.77C23.34 5.58 18.27.5 12 .5Z"/></svg>
+                Code
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-num">08</div>
+          <div class="project-body">
+            <div class="head">
+              <h3>Task Tracker</h3>
+              <span class="badge completed">Completed</span>
+            </div>
+            <p class="desc">A simple, efficient TODO system – task add / update / delete with a clean React UI.</p>
+            <div class="tag-row">
+              <span class="tag accent">React</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">Bootstrap</span>
+              <span class="tag">HTML / CSS</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/mdruhulkuddus/Task-Tracker" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.66 5.58.66 11.86c0 5.02 3.25 9.27 7.76 10.77.57.1.78-.25.78-.55v-1.94c-3.16.69-3.82-1.36-3.82-1.36-.51-1.31-1.26-1.66-1.26-1.66-1.03-.71.08-.7.08-.7 1.14.08 1.74 1.17 1.74 1.17 1.01 1.74 2.66 1.24 3.31.95.1-.74.4-1.24.72-1.53-2.52-.29-5.17-1.26-5.17-5.61 0-1.24.44-2.25 1.17-3.04-.12-.29-.51-1.44.11-3.01 0 0 .96-.31 3.13 1.16a10.8 10.8 0 0 1 5.7 0c2.17-1.47 3.13-1.16 3.13-1.16.62 1.57.23 2.72.11 3.01.73.79 1.17 1.8 1.17 3.04 0 4.36-2.65 5.31-5.18 5.6.41.35.78 1.04.78 2.1v3.11c0 .3.21.66.79.55 4.5-1.5 7.75-5.75 7.75-10.77C23.34 5.58 18.27.5 12 .5Z"/></svg>
+                Code
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-num">09</div>
+          <div class="project-body">
+            <div class="head">
+              <h3>Laravel Projects (Collection)</h3>
+              <span class="badge live">Ongoing</span>
+            </div>
+            <p class="desc">A working repository of Laravel code, mini-projects and patterns I've explored over time.</p>
+            <div class="tag-row">
+              <span class="tag accent">Laravel</span>
+              <span class="tag">PHP</span>
+              <span class="tag">MySQL</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/mdruhulkuddus/Laravel-Projects" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.66 5.58.66 11.86c0 5.02 3.25 9.27 7.76 10.77.57.1.78-.25.78-.55v-1.94c-3.16.69-3.82-1.36-3.82-1.36-.51-1.31-1.26-1.66-1.26-1.66-1.03-.71.08-.7.08-.7 1.14.08 1.74 1.17 1.74 1.17 1.01 1.74 2.66 1.24 3.31.95.1-.74.4-1.24.72-1.53-2.52-.29-5.17-1.26-5.17-5.61 0-1.24.44-2.25 1.17-3.04-.12-.29-.51-1.44.11-3.01 0 0 .96-.31 3.13 1.16a10.8 10.8 0 0 1 5.7 0c2.17-1.47 3.13-1.16 3.13-1.16.62 1.57.23 2.72.11 3.01.73.79 1.17 1.8 1.17 3.04 0 4.36-2.65 5.31-5.18 5.6.41.35.78 1.04.78 2.1v3.11c0 .3.21.66.79.55 4.5-1.5 7.75-5.75 7.75-10.77C23.34 5.58 18.27.5 12 .5Z"/></svg>
+                Code
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-num">10</div>
+          <div class="project-body">
+            <div class="head">
+              <h3>Awesome Free AI Tools</h3>
+              <span class="badge live">231+ tools</span>
+            </div>
+            <p class="desc">Curated list of 231+ genuinely free AI tools across 35+ categories – a giving-back-to-the-community side project.</p>
+            <div class="tag-row">
+              <span class="tag accent">Curation</span>
+              <span class="tag">Open Source</span>
+              <span class="tag">Markdown</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/mdruhulkuddus/awesome-free-ai-tools" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.66 5.58.66 11.86c0 5.02 3.25 9.27 7.76 10.77.57.1.78-.25.78-.55v-1.94c-3.16.69-3.82-1.36-3.82-1.36-.51-1.31-1.26-1.66-1.26-1.66-1.03-.71.08-.7.08-.7 1.14.08 1.74 1.17 1.74 1.17 1.01 1.74 2.66 1.24 3.31.95.1-.74.4-1.24.72-1.53-2.52-.29-5.17-1.26-5.17-5.61 0-1.24.44-2.25 1.17-3.04-.12-.29-.51-1.44.11-3.01 0 0 .96-.31 3.13 1.16a10.8 10.8 0 0 1 5.7 0c2.17-1.47 3.13-1.16 3.13-1.16.62 1.57.23 2.72.11 3.01.73.79 1.17 1.8 1.17 3.04 0 4.36-2.65 5.31-5.18 5.6.41.35.78 1.04.78 2.1v3.11c0 .3.21.66.79.55 4.5-1.5 7.75-5.75 7.75-10.77C23.34 5.58 18.27.5 12 .5Z"/></svg>
+                Code
+              </a>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section class="section reveal">
+        <div class="card" style="text-align:center;">
+          <p style="color: var(--text-dim); font-size: 14px; margin-bottom:12px;">There are <strong style="color:var(--accent)">67+ public repositories</strong> on my GitHub.</p>
+          <a href="https://github.com/mdruhulkuddus?tab=repositories" target="_blank" rel="noopener" class="btn">Browse all repos on GitHub →</a>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <span>© <span data-year></span> Md. Ruhul Kuddus</span>
+        <span>Hand-coded with HTML, CSS &amp; JS – no frameworks.</span>
+      </footer>
+    </main>
+  </div>
+
+  <script src="assets/js/sidebar.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
